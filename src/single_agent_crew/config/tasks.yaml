@@ -1,17 +1,17 @@
-research_task:
+coding_task:
   description: >
-    Conduct a thorough research about {topic}
-    Make sure you find any interesting and relevant information given
-    the current year is {current_year}.
+    Build a React website with latest tech available.
+    Test the site, make sure no runtime errors.
   expected_output: >
-    A list with 10 bullet points of the most relevant information about {topic}
-  agent: researcher
+    Full fledged app about {topic} which includes the {specifics}.
+    Store the app in output folder. If it is not there, create it.
+  agent: coder
 
-reporting_task:
+documenting_task:
   description: >
-    Review the context you got and expand each topic into a full section for a report.
-    Make sure the report is detailed and contains any and all relevant information.
+    Document the React app you created so mid and junior developers could later support the app and understand how to add new features
+    based on the principles how you developed it.
   expected_output: >
-    A fully fledged report with the main topics, each with a full section of information.
-    Formatted as markdown without '```'
-  agent: reporting_analyst
+    Proper documentation, stored in doc.md
+  agent: coder
+  output: output/doc.md
